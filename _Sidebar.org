@@ -1,2 +1,1 @@
-English
-中文
+|[English](https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home)|[中文](https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home_zh_cn)|

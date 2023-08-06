@@ -1,0 +1,4 @@
+* Metanote 用户手册 
+Metanote 是一款移动端支持 org-mode 的纯文本编辑器，可以用来写作，做 TODO-list 或项目管理。如果您有 Emacs 的使用经验，您几乎可以毫无障碍的使用 Metanote，几乎所有的概念都是那么熟悉。
+
+即使您没有任何 org-mode 或 Emacs 经验，您也可以快速的掌握 Metanote 的使用。Metanote 的所有功能设计都是从效率出发，干净利落，回归本源。您可以毫无负担的使用 Metanote，一切皆是文本，一切比可编辑。

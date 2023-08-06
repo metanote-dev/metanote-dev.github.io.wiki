@@ -1,0 +1,35 @@
+|[English](https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home)|[中文](https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home_zh_cn)|
+
+** 文件
+- 如何新建文件和文件夹
+  - 选择位置
+  - 连续路径
+- 存储位置
+  - 什么是位置
+  - 添加位置
+  - 位置可以干什么
+  - 移除 Auto-fill
+- 文件管理器
+
+** 编辑
+- 文档的基本结构
+  - 主题
+  - 段落
+  - 块
+- 编辑与保存
+  - 插入面板
+  - 功能面板
+  - 列表的编辑
+- 迷你编辑器
+
+** 闪现
+- 什么是闪现
+- 默认支持的闪现
+- 自定义闪现
+
+** 聚合视图
+- 什么是聚合视图
+
+** 整理
+
+** 时间戳

@@ -1,4 +1,4 @@
-|[English][https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home]|[中文][https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home_zh_cn]|
+|[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home][English]]|[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home_zh_cn][中文]]|
 
 ** 文件
 - [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/new_file_and_dir][如何新建文件和文件夹]]

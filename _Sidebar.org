@@ -1,1 +1,3 @@
 |[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home][English]]|[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E5%85%B3%E4%BA%8E][中文]]|
+
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/How-to-sync-your-org-files-using-Git][How to sync your org files using Git]]

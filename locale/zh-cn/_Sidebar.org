@@ -1,33 +1,8 @@
 |[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home][English]]|[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home_zh_cn][中文]]|
 
-** 文件
-- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/new_file_and_dir][如何新建文件和文件夹]]
-- 存储位置
-  - 什么是位置
-  - 添加位置
-  - 位置可以干什么
-  - 移除 Auto-fill
-- 文件管理器
-
-** 编辑
-- 文档的基本结构
-  - 主题
-  - 段落
-  - 块
-- 编辑与保存
-  - 插入面板
-  - 功能面板
-  - 列表的编辑
-- 迷你编辑器
-
-** 闪现
-- 什么是闪现
-- 默认支持的闪现
-- 自定义闪现
-
-** 聚合视图
-- 什么是聚合视图
-
-** 整理
-
-** 时间戳
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Org-mode-%E7%AE%80%E6%98%8E%E6%95%99%E7%A8%8B][Org mode 简明教程]]
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E5%A6%82%E4%BD%95%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%92%8C%E6%96%87%E4%BB%B6%E5%A4%B9][如何新建文件和文件夹]]
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E6%96%87%E6%A1%A3%E5%86%85%E8%AE%BE%E7%BD%AE-InBufferSettings][文档内设置 InBufferSettings]]
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E6%97%A5%E7%A8%8B%E6%B8%85%E5%8D%95-Agenda-View][日程清单 Agenda View]]
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E4%B8%80%E7%A7%8D%E7%AE%80%E5%8D%95%E6%9C%89%E6%95%88%E7%9A%84GTD%E5%B7%A5%E4%BD%9C%E6%B5%81][一种简单有效的GTD工作流]]
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Git%E5%90%8C%E6%AD%A5][如何使用Git同步]]

@@ -1,0 +1,17 @@
+[[https://raw.githubusercontent.com/metanote-dev/metanote-dev.github.io/main/img/services/dashboard.png]]
+
+* Create a new file
+
+Enter the path of the file you want to create in the search bar at the top of any window and click 'Done' to create it.
+
+1. If no file extension is entered, a .org file will be created by default.
+2. If the path ends with '/', a folder will be created.
+3. If one or more intermediate paths to the file do not exist, the folders for these paths will be created automatically.
+4. If the file at the input path already exists, clicking 'Done' or directly on the file will open the selected file in a new window.
+
+* Tips
+During the input of the path, you can use the 'TAB' key on the keyboard toolbar for automatic completion.
+
+1. If the entered path matches only one file or folder, clicking the 'TAB' key will autocomplete the path for that file or folder.
+2. If the entered path has multiple matching files or folders, double-clicking 'TAB' will select the first item.
+3. You can directly click on a folder to select the path.

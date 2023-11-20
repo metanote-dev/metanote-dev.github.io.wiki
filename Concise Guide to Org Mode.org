@@ -1,0 +1,74 @@
+This tutorial itself is written using org mode. Please refer to the source file for instructions on how to use org mode. Or use Metanote to read it.
+
+* This is a headline
+* This is a headline with section
+I am the section
+** This is a sub headline, I am a child topic of the previous one
+Different-level headlines naturally form a parent-child structure, known as an "Outline". Outlines, like a book's table of contents or a mind map, are a very effective way to organize content and analyze issues. For example, let's consider and analyze the matter of "poor sales performance".
+*** Poor Sales Performance
+**** Personnel
+***** Is communication efficient?
+***** Is there a loss of key personnel?
+**** Environment
+***** Industry competitive situation
+**** Channels
+***** Online channels
+***** Offline channels
+**** Content
+***** Is the content attractive?
+***** Is the target audience precise?
+***** ...
+* TODO This is a headline with a status
+After the * symbol and before the title content, the part separated by spaces is the status of the topic, also known as "TODO keyword".
+** What is the use of TODO keywords?
+As the name suggests, it marks the status of a headline. If a headline is a task, you can use status to mark the progress of a task, such as "In-Progress," "Testing," "Done," "Released," etc. Then, we can use the status to retrieve and manage headlines conveniently in the Agenda view.
+** Custom TODO Keywords
+Not all content separated by spaces after the * symbol and before the title is considered a TODO keyword because there might be spaces in the title itself. To avoid misinterpretation, "TODO keywords" need to be predefined in the settings. Any content matching the preset terms and appearing after the * symbol and before the title is considered a TODO keyword.
+
+What you need to know about "TODO keywords":
+1. "TODO" and "DONE" are defaults, and you don't need to define them.
+2. All TODO keywords have only two states: completed or not. When you customize a "TODO keyword," you need to specify two things:
+   1. Name
+   2. Whether this status is completed or not
+* This is a headline with Planning
+SCHEDULED: <2023-11-18 六>
+A standalone line immediately following the headline and matching the format "SCHEDULED: <2023-11-18 六>" is called "Planning." Planning is just plain text, and we can edit it just like other content.
+
+Planning assigns a time to the headline. "SCHEDULED" represents the scheduled time, and there are also "DEADLINE" and "CLOSED" to represent the latest and closing times.
+
+Headlines with Planning will appear in the corresponding date in the Agenda view, and there can be notifications. This way, we can easily check each day's schedule in the Agenda view. Planning can be used to record birthdays, today's events, and meeting arrangements, for example:
+** Weekly meetings on Tuesdays
+SCHEDULED: <2023-11-14 二 +1w>
+This topic will now appear every Tuesday in the Agenda view.
+* This is a headline with Tags                                    :tag1:tag2:
+Tags, as the name suggests, are labels attached to a headline. You can then retrieve and filter headlines by Tag in the Agenda view.
+** Sub headlines inherit tags from the parent topic                   :tag3:
+Due to the natural hierarchical structure of outlines, tags can be inherited. For example, this headline automatically has three tags: "tag1," "tag2," and "tag3." The inheritance feature can be disabled when customizing the Agenda view.
+* This is a headline with Properties
+:PROPERTIES:
+:Name: Property Value
+:END:
+Each line between ":PROPERTIES:" and ":END:" adds a property to the headline. The part between colons is the property name, and what follows is the property value.
+** What are Properties for?
+Properties, like tags, are for convenient retrieval of headlines in the Agenda view. Compared to tags, properties are more flexible. For instance, if we use topics to record favorite songs, we can add properties like artist and style:
+*** Let It Be
+:PROPERTIES:
+:Artist: The Beatles
+:Style: Rock
+:END:
+*** Someone Like You
+:PROPERTIES:
+:Artist: Adele
+:Style: Pop
+:END:
+This way, we can find songs by different artists and styles in the Agenda view.
+** DONE Default Property
+Each headline defaults to having several properties, even if you haven't defined them. You can retrieve them in the Agenda view. For example, the current headline defaults to the following properties, where the property name and value are:
+1. TODO: DONE
+2. LEVEL: 2
+3. TITLE: Default Property
+* TODO A complete headline                                              :tag:
+SCHEDULED: <2023-11-18 六>
+:PROPERTIES:
+:PropertyName: Property Value
+:END:

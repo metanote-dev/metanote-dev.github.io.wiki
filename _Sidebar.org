@@ -1,5 +1,6 @@
 |[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Home][English]]|[[https://github.com/metanote-dev/metanote-dev.github.io/wiki/%E5%85%B3%E4%BA%8E][中文]]|
 
+- [[https://github.com/metanote-dev/metanote-dev.github.io/wiki][About Metanote]]
 - [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/Concise-Guide-to-Org-Mode][Concise Guide to Org Mode]]
 - [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/How-to-create-new-files-and-folders][How to create new files and folders]]
 - [[https://github.com/metanote-dev/metanote-dev.github.io/wiki/InBufferSettings][InBufferSettings]]
